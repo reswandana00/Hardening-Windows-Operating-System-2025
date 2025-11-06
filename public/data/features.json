@@ -1,0 +1,144 @@
+{
+  "category": {
+    "domain": {
+      "features": [
+        {
+          "id": "Reg_Anony_Shares",
+          "name": "Disable Anonymous Sharing",
+          "description": "Prevents unauthorized users from accessing shared folders without authentication"
+        },
+        {
+          "id": "Reg_AutoPlay",
+          "name": "Disable AutoPlay",
+          "description": "Stops automatic execution when inserting external media such as USB drives"
+        },
+        {
+          "id": "Reg_TSC_Restrict",
+          "name": "Restrict Remote Desktop Session",
+          "description": "Limits access to Remote Desktop sessions for better security"
+        },
+        {
+          "id": "Reg_Port_Redirection",
+          "name": "Restrict Port Redirection",
+          "description": "Blocks port redirection from external devices"
+        },
+        {
+          "id": "Reg_Logons_Cache",
+          "name": "Disable Logon Cache",
+          "description": "Reduces the risk of offline password attacks"
+        },
+        {
+          "id": "Reg_LocalProfiles",
+          "name": "Disable Local Profiles",
+          "description": "Ensures consistency of policies by preventing local roaming profiles"
+        },
+        {
+          "id": "Reg_No_C-A-D",
+          "name": "Disable Secure Attention Sequence",
+          "description": "Prevents bypass of Ctrl+Alt+Del security requirement"
+        }
+      ]
+    },
+    "local": {
+      "features": [
+        {
+          "id": "Reg_WindowsFirewall",
+          "name": "Enable Windows Firewall",
+          "description": "Protects the system from unauthorized network access"
+        },
+        {
+          "id": "Reg_DisableControlPanel",
+          "name": "Disable Control Panel",
+          "description": "Prevents users from changing system settings via Control Panel"
+        },
+        {
+          "id": "Reg_DisableRun",
+          "name": "Disable Run Command",
+          "description": "Blocks access to the Run feature to avoid unauthorized commands"
+        },
+        {
+          "id": "Reg_DisableWindowsUpdate",
+          "name": "Disable Windows Update",
+          "description": "Stops automatic system updates (not recommended for security)"
+        }
+      ]
+    },
+    "password": {
+      "features": [
+        {
+          "id": "GPO_Password_Policy",
+          "name": "Strong Password Policy",
+          "description": "Enforces the use of strong passwords for all accounts"
+        },
+        {
+          "id": "Windows Blank Passwords",
+          "name": "Block Blank Passwords",
+          "description": "Disallows accounts with empty passwords"
+        },
+        {
+          "id": "VNC Blank Passwords",
+          "name": "Disable VNC Blank Passwords",
+          "description": "Prevents VNC remote access without authentication"
+        },
+        {
+          "id": "LAPS",
+          "name": "Local Admin Password Solution (LAPS)",
+          "description": "Manages local administrator passwords automatically"
+        }
+      ]
+    },
+    "storage": {
+      "features": [
+        {
+          "id": "FAT_FS",
+          "name": "Convert FAT to NTFS",
+          "description": "Uses the more secure NTFS file system instead of FAT"
+        },
+        {
+          "id": "Reg_HideDrives",
+          "name": "Hide Specific Drives",
+          "description": "Hides certain drives from user access for security"
+        },
+        {
+          "id": "BitLocker",
+          "name": "BitLocker Encryption",
+          "description": "Encrypts disk drives to protect data if the device is stolen"
+        }
+      ]
+    },
+    "addition": {
+      "features": [
+        {
+          "id": "Reg_DisableCMD",
+          "name": "Disable Command Prompt",
+          "description": "Blocks access to CMD to prevent execution of harmful commands"
+        },
+        {
+          "id": "Reg_DisableTaskMgr",
+          "name": "Disable Task Manager",
+          "description": "Prevents users from terminating critical processes"
+        },
+        {
+          "id": "Reg_DisableRegistryTools",
+          "name": "Disable Registry Tools",
+          "description": "Prevents users from editing Windows registry settings"
+        },
+        {
+          "id": "Reg_DisableSoftwareInstallation",
+          "name": "Disable Software Installation",
+          "description": "Stops users from installing unauthorized applications"
+        },
+        {
+          "id": "AppLocker / SRP",
+          "name": "Application Control (AppLocker/SRP)",
+          "description": "Allows only approved applications to run on the system"
+        },
+        {
+          "id": "Windows Sandbox",
+          "name": "Windows Sandbox",
+          "description": "Runs suspicious applications in an isolated environment"
+        }
+      ]
+    }
+  }
+}
